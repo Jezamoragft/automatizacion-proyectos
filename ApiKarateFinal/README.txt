@@ -1,0 +1,2 @@
+## README para **ApiKarateFinal**
+Se realiza flujo de creacion de Registro usando (POST → PUT → DELETE → GET), llamando los datos desde  `post.json` y y dejando evidencia de la Ejecucion en `karate-summary.html`.
